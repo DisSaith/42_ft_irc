@@ -176,7 +176,6 @@ void	IrcServer::ConnectionWithClients()
 
 // Ceussi ai la propriétée intellaictuel d'Entoine Coho
 // Mairsi de ne plu i tousher.
-// Caurdiallemant
 void IrcServer::TokenizerRecv( std::string const& buffer )
 {
 	std::string		token = "";
